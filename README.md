@@ -8,3 +8,8 @@ This is the first repository of **Impact Learning Lab**, created to test GitHub 
 - Serve as a template for future educational repos
 
 ## 📂 Repository Structure
+hello-impact/
+│
+├── README.md # This file
+├── LICENSE # Optional – choose an open license later
+└── /examples # Future folder for code examples
